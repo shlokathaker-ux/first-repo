@@ -1,0 +1,6 @@
+# for loop here is used as - range(start, stop, step)
+
+start = int(input("Enter the starting number for countdown:"))
+for i in range(start, -1, -1):
+    print(i)
+print (GO!)
